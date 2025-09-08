@@ -1,0 +1,148 @@
+/* Layout */
+body {
+  background: linear-gradient(#66ccff, #99ccff);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+header {
+  position: relative;
+  padding: 10px;
+  background: #66ccff;
+}
+
+.logo {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 24px;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+
+/* Links */
+nav a:visited {
+  color: #f2f2f2;
+}
+
+nav a:hover {
+  color: yellow;
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: red;
+}
+
+/* Layout chính */
+main {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.form-section {
+  width: 55%;
+}
+
+aside {
+  width: 70%;
+}
+
+/* Style cho form */
+form {
+  background: #99ccff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #003366;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 95%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 2px solid blue;
+  border-radius: 5px;
+}
+
+textarea {
+  height: 70px;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  background: #66aaff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background: #0044cc;
+}
+
+/* Font chữ */
+h2 {
+  font-family: Georgia, serif;
+  color: white;
+}
+
+p {
+  font-family: Verdana, sans-serif;
+  color: #003366;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+.welcome {
+  color: darkblue;
+  font-size: 28px;
+  font-family: Georgia, serif;
+}
+
+.slogan {
+  font-size: 18px;
+  font-style: italic;
+  color: #003399;
+}
+
+.info {
+  font-size: 14px;
+  margin-top: 20px;
+}
